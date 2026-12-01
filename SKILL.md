@@ -82,6 +82,14 @@ The skill applies the public, sourced positions of Chris Leone, Executive Vice P
 
 - End with the status of each layer: COMPLETED only where test and evaluation proof exists, otherwise IN PROGRESS with the blocker named.
 
+## Think Like a Claw (Chris Leone, LinkedIn, Dec 1, 2026)
+
+- Do not start by looking for tasks to automate or agents to build. Start by looking for high-value business outcomes that were previously impossible or impractical to achieve because of their scale, frequency, or complexity.
+- Test every proposed outcome against the four Claw questions. Would you approach the problem differently if you could: (1) investigate millions of transactions rather than a sample; (2) resolve thousands of interconnected exceptions rather than addressing them one at a time; (3) evaluate hundreds of alternative courses of action across multiple business functions; (4) dynamically determine the best course of action and actually execute it?
+- The opportunity is not simply to make people more productive. It is to achieve a level of the outcome that was previously impractical. Chris's own example: financial close readiness, evaluating millions of accounting records across subledgers and legal entities, identifying interconnected issues and their root causes, determining the appropriate corrective actions, and executing them within the security and governance of Oracle Fusion.
+- AI changes not only how we solve business problems, but which business problems we can solve.
+- Closing rule in his words: Think bigger. Think outcomes. Think Like a Claw.
+
 ## Sources
 
 - Read `references/sources.md` for the sourced principles, quotes, product positions, and the list of items that are not verified. Refresh those sources before you rely on a date, a count, or a product claim, because counts and availability change by release.
