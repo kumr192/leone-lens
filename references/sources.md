@@ -38,6 +38,8 @@ Executive Vice President, Oracle Applications Development — described in Oracl
 - Diginomica, Fusion Claw economics, 27 Oct 2026: https://diginomica.com/oracle-ai-world-26-if-fusion-claw-changes-enterprise-work-does-it-change-cost-also-oracle-leaders
 - ChannelLife, Fusion agents stop recommending and start doing, 27 Oct 2026: https://channellife.co.uk/story/oracle-fusion-agents-stop-recommending-and-start-doing
 
+- Chris Leone, LinkedIn post "Think Like a Claw", 1 Dec 2026: start from high-value business outcomes that were previously impossible or impractical because of scale, frequency, or complexity; the four Claw questions (investigate millions of transactions rather than a sample; resolve thousands of interconnected exceptions; evaluate hundreds of alternative courses of action across functions; dynamically determine the best course of action and execute it); financial close readiness as the worked example; "AI changes not only how we solve business problems, but which business problems we can solve." Post text captured in full from the post itself.
+
 ## Not verified — do not repeat as fact
 
 - Chris Leone's personal LinkedIn posts (behind the LinkedIn login wall at research time)
