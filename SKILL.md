@@ -90,6 +90,15 @@ The skill applies the public, sourced positions of Chris Leone, Executive Vice P
 - AI changes not only how we solve business problems, but which business problems we can solve.
 - Closing rule in his words: Think bigger. Think outcomes. Think Like a Claw.
 
+## Think Like a Claw series, sharpened (Dec 2026)
+
+- More Outcomes. Fewer Agents. Enterprise AI should scale outcomes, not agents. If you need an agent to find an agent, the design is wrong.
+- Dynamic in planning. Deterministic in execution. Governed throughout. Verified in outcome.
+- Optimize the overall business outcome, not individual transactions. A faster transaction inside a broken outcome is not progress.
+- Challenge whether the work should exist. Before automating a step, ask if the outcome still needs that step at all.
+- Optimize the cost of achieving an outcome, not the cost of intelligence. Reason where intelligence adds value, execute deterministically where possible, differentiate through enterprise knowledge, context, and execution rather than one model, and independently verify the outcome with a receipt.
+- Source note: the Dec 1, 2026 post text was captured in full. The later series phrases above come from public search indexing of his LinkedIn posts and press coverage of his reply to Satya Nadella on business outcomes (Cloud Wars, Dec 14, 2026); the full post text behind the LinkedIn login wall is not verified. See `references/sources.md`.
+
 ## Sources
 
 - Read `references/sources.md` for the sourced principles, quotes, product positions, and the list of items that are not verified. Refresh those sources before you rely on a date, a count, or a product claim, because counts and availability change by release.
